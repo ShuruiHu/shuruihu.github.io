@@ -56,7 +56,7 @@ window.SITE_DATA = {
 
   projects: [
     {
-      visual: "Bipedal Robotics",
+      visual: "Ostrich-Inspired Bipedal Robot",
       accent: "amber",
       featured: true,
       image: "assets/img/ostrich-robot.jpg",
@@ -81,7 +81,7 @@ window.SITE_DATA = {
       detail: "Embedded · Networking"
     },
     {
-      visual: "Handheld Interactive System",
+      visual: "Human–Computer Interaction",
       accent: "violet",
       image: "assets/img/wandora-interaction.gif",
       imageAlt: "Rendered Wandora interface animation on its 160×80 color screen",
@@ -98,7 +98,7 @@ window.SITE_DATA = {
       accent: "slate",
       image: "assets/img/voron-2.4.jpg",
       imageAlt: "Voron 2.4 3D printer on the workbench",
-      title: "Voron 2.4 Embedded Control Build",
+      title: "Voron 2.4 3D Printer",
       description: "Independent assembly, wiring, configuration, and debugging of a Voron 2.4 3D printer with integrated motion, sensing, thermal, and embedded control subsystems.",
       status: "Completed",
       detail: "Embedded · Motion Control"
