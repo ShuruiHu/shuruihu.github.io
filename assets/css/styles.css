@@ -330,3 +330,12 @@ h1 { letter-spacing: -0.035em; }
   .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .project-card .project-body h3 { font-size: 18px; }
 }
+/* Keep project titles on one line */
+.project-body h3, .project-visual span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.project-visual span { font-size: 20px; }
+@media (min-width: 901px) { .project-card:not(.featured) .project-body h3 { font-size: 16px; } }
+.project-card.featured .project-visual span { font-size: 24px; }
+@media (max-width: 640px) { .project-body h3 { font-size: 16px; } .project-visual span, .project-card.featured .project-visual span { font-size: 18px; } }
+@media (max-width: 640px) { .project-body h3 { font-size: 15px; letter-spacing: -0.01em; white-space: normal; overflow: visible; } }
+.project-footer > span:first-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+@media (max-width: 640px) { .project-footer { flex-wrap: wrap; } .project-footer > span:first-child { white-space: normal; overflow: visible; } }

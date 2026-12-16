@@ -64,7 +64,7 @@ window.SITE_DATA = {
       title: "Ostrich Robot",
       description: "An ostrich-inspired bipedal robot with a 3D-printed structure and multiple actuated degrees of freedom per leg. An on-body screen is the control center of the whole system, two chest lights switch in sync with adjustable brightness, and a camera sits on top of the head. Walking is learned in simulation and brought back to the real robot, which can squat and stand, walk slowly, walk fast, and be directed by the Wandora wand.",
       status: "In progress",
-      detail: "Legged Robotics · Sim-to-Real · 3D Printing",
+      detail: "Legged Robotics · Sim-to-Real",
       links: [
         { label: "Video", url: "" },
         { label: "GitHub", url: "" }
@@ -75,9 +75,9 @@ window.SITE_DATA = {
       accent: "teal",
       image: "assets/img/vlan-switch.jpg",
       imageAlt: "Micro VLAN-managed switch with its status screen and connected Ethernet ports",
-      title: "Micro VLAN-Managed Network Switch",
+      title: "Micro VLAN Switch",
       description: "A compact managed Ethernet switch with real-time port monitoring, VLAN configuration, traffic display, and a small color GUI.",
-      status: "Project page placeholder",
+      status: "Details soon",
       detail: "Embedded · Networking"
     },
     {
@@ -87,7 +87,7 @@ window.SITE_DATA = {
       imageAlt: "Rendered Wandora interface animation on its 160×80 color screen",
       title: "Wandora",
       description: "A multifunctional magic wand built on the ESP32-C6, with a 160×80 color screen, rotary encoder, finger buttons, IMU, and haptic feedback. It runs its own interactive system with themes, a card-based home screen, Wi-Fi/Bluetooth, OTA updates, a BLE air mouse, games, and signed installable apps, plus a native Windows firmware simulator. It also serves as the wand that commands the Ostrich Robot.",
-      detail: "ESP32-C6 · Embedded UI · PlatformIO",
+      detail: "ESP32-C6 · Embedded UI",
       links: [
         { label: "Video", url: "https://youtu.be/V5AOy-oEViQ" },
         { label: "GitHub", url: "https://github.com/ShuruiHu/Wandora" }
