@@ -73,6 +73,8 @@ window.SITE_DATA = {
     {
       visual: "Embedded Networking",
       accent: "teal",
+      image: "assets/img/vlan-switch.jpg",
+      imageAlt: "Micro VLAN-managed switch with its status screen and connected Ethernet ports",
       title: "Micro VLAN-Managed Network Switch",
       description: "A compact managed Ethernet switch with real-time port monitoring, VLAN configuration, traffic display, and a small color GUI.",
       status: "Project page placeholder",
