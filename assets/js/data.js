@@ -63,7 +63,11 @@ window.SITE_DATA = {
       title: "Ostrich Robot",
       description: "An ostrich-inspired bipedal robot with a 3D-printed structure and multiple actuated degrees of freedom per leg. An on-body screen is the control center of the whole system, two chest lights switch in sync with adjustable brightness, and a camera sits on top of the head. Walking is learned in simulation and brought back to the real robot, which can squat and stand, walk slowly, walk fast, and be directed by the Wandora wand.",
       status: "In progress",
-      detail: "Legged Robotics · Sim-to-Real · 3D Printing"
+      detail: "Legged Robotics · Sim-to-Real · 3D Printing",
+      links: [
+        { label: "Video", url: "" },
+        { label: "GitHub", url: "" }
+      ]
     },
     {
       visual: "Embedded Networking",

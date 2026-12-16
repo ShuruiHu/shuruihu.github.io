@@ -71,7 +71,9 @@
       ? `<img src="${item.image}" alt="${item.imageAlt || item.title}" loading="lazy" /><span>${item.visual}</span>`
       : `<span>${item.visual}</span>`;
     const right = item.links
-      ? `<span class="project-links">${item.links.map((l) => `<a class="project-link" href="${l.url}" target="_blank" rel="noreferrer">${l.label} ↗</a>`).join("")}</span>`
+      ? `<span class="project-links">${item.links.map((l) => l.url
+        ? `<a class="project-link" href="${l.url}" target="_blank" rel="noreferrer">${l.label} ↗</a>`
+        : `<a class="project-link" aria-disabled="true">${l.label} ↗</a>`).join("")}</span>`
       : `<span class="project-status">${item.status}</span>`;
     article.innerHTML = `
       <div class="project-visual">${visual}</div>
