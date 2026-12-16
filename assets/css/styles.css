@@ -318,3 +318,4 @@ h1 { letter-spacing: -0.035em; }
 .project-link { padding: 4px 10px; border-radius: 999px; background: var(--text); color: #fff; font-weight: 600; transition: background .18s ease; }
 .project-link:hover { background: var(--accent); }
 .project-link:not([href]) { cursor: default; }
+.project-visual { aspect-ratio: 4 / 3; }
