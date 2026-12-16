@@ -58,6 +58,8 @@ window.SITE_DATA = {
     {
       visual: "Bipedal Robotics",
       accent: "amber",
+      image: "assets/img/ostrich-robot.jpg",
+      imageAlt: "Ostrich Robot standing with its chest lights on",
       title: "Ostrich Robot",
       description: "An ostrich-inspired bipedal robot with a 3D-printed structure and multiple actuated degrees of freedom per leg. An on-body screen is the control center of the whole system, two chest lights switch in sync with adjustable brightness, and a camera sits on top of the head. Walking is learned in simulation and brought back to the real robot, which can squat and stand, walk slowly, walk fast, and be directed by the Wandora wand.",
       status: "In progress",
