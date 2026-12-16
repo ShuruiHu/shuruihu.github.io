@@ -319,3 +319,14 @@ h1 { letter-spacing: -0.035em; }
 .project-link:hover { background: var(--accent); }
 .project-link:not([href]) { cursor: default; }
 .project-visual { aspect-ratio: 4 / 3; }
+.project-card.featured { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.project-card.featured .project-visual { aspect-ratio: 1500 / 1640; }
+.project-card.featured .project-body { padding: 36px; justify-content: center; }
+.project-card.featured .project-body h3 { font-size: 26px; }
+.project-card.featured .project-body p { font-size: 15px; }
+.project-card.featured .project-footer { margin-top: 28px; }
+@media (max-width: 900px) { .project-card.featured { grid-template-columns: 1fr; } .project-card.featured .project-body { padding: 24px; } }
+@media (min-width: 901px) {
+  .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .project-card .project-body h3 { font-size: 18px; }
+}

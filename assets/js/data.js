@@ -58,6 +58,7 @@ window.SITE_DATA = {
     {
       visual: "Bipedal Robotics",
       accent: "amber",
+      featured: true,
       image: "assets/img/ostrich-robot.jpg",
       imageAlt: "Ostrich Robot standing with its chest lights on",
       title: "Ostrich Robot",

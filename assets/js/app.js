@@ -66,7 +66,7 @@
   const projects = $("project-list");
   data.projects.forEach((item) => {
     const article = document.createElement("article");
-    article.className = `project-card accent-${item.accent || "blue"}${item.image ? " has-image" : ""}`;
+    article.className = `project-card accent-${item.accent || "blue"}${item.image ? " has-image" : ""}${item.featured ? " featured" : ""}`;
     const visual = item.image
       ? `<img src="${item.image}" alt="${item.imageAlt || item.title}" loading="lazy" /><span>${item.visual}</span>`
       : `<span>${item.visual}</span>`;
