@@ -66,7 +66,7 @@ window.SITE_DATA = {
       status: "In progress",
       detail: "Legged Robotics · Sim-to-Real",
       links: [
-        { label: "Video", url: "" },
+        { label: "Video", url: "https://youtu.be/xuBI76fnSek" },
         { label: "GitHub", url: "" }
       ]
     },
