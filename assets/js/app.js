@@ -66,15 +66,21 @@
   const projects = $("project-list");
   data.projects.forEach((item) => {
     const article = document.createElement("article");
-    article.className = "project-card";
+    article.className = `project-card accent-${item.accent || "blue"}${item.image ? " has-image" : ""}`;
+    const visual = item.image
+      ? `<img src="${item.image}" alt="${item.imageAlt || item.title}" loading="lazy" /><span>${item.visual}</span>`
+      : `<span>${item.visual}</span>`;
+    const right = item.links
+      ? `<span class="project-links">${item.links.map((l) => `<a class="project-link" href="${l.url}" target="_blank" rel="noreferrer">${l.label} ↗</a>`).join("")}</span>`
+      : `<span class="project-status">${item.status}</span>`;
     article.innerHTML = `
-      <div class="project-visual">${item.visual}</div>
+      <div class="project-visual">${visual}</div>
       <div class="project-body">
         <h3>${item.title}</h3>
         <p>${item.description}</p>
         <div class="project-footer">
           <span>${item.detail}</span>
-          <span class="project-status">${item.status}</span>
+          ${right}
         </div>
       </div>`;
     projects.appendChild(article);

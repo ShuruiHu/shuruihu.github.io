@@ -19,16 +19,10 @@ window.SITE_DATA = {
 
   about: [
     "I am pursuing an M.S. in Computer Engineering at Columbia University. Before Columbia, I received a B.S. in Computer Science and Technology (Big Data) from China University of Geosciences in 2026.",
-    "My recent work spans LiDAR–vision multimodal low-light enhancement, efficient deep-learning deployment, medical image segmentation, and remote-sensing super-resolution. I am particularly interested in sensor–algorithm–system co-design: building models that remain useful when they meet real sensors, real hardware, and real deployment constraints."
+    "My recent work spans efficient deep-learning deployment, medical image segmentation, and remote-sensing super-resolution. I am particularly interested in sensor–algorithm–system co-design: building models that remain useful when they meet real sensors, real hardware, and real deployment constraints."
   ],
 
   research: [
-    {
-      meta: "Multimodal Perception",
-      title: "LiDAR–Vision Low-Light Enhancement",
-      description: "A multimodal enhancement system for autonomous systems in extremely low illumination, spanning synchronized data acquisition, LiDAR–image fusion, model design, and embedded deployment.",
-      tags: ["LiDAR", "Computer Vision", "TensorRT", "Edge AI"]
-    },
     {
       meta: "Medical Vision",
       title: "PolyMamba",
@@ -62,31 +56,42 @@ window.SITE_DATA = {
 
   projects: [
     {
-      visual: "Multimodal Nighttime Perception",
-      title: "LiDAR–Vision Enhancement Platform",
-      description: "Portable data-collection and inference platform integrating an IMX307 camera, Velodyne VLP-16 LiDAR, multimodal enhancement, and deployment on embedded AI hardware.",
-      status: "Project page placeholder",
-      detail: "Vision · LiDAR · Edge AI"
+      visual: "Bipedal Robotics",
+      accent: "amber",
+      title: "Ostrich Robot",
+      description: "An ostrich-inspired bipedal robot with a 3D-printed structure and multiple actuated degrees of freedom per leg. An on-body screen is the control center of the whole system, two chest lights switch in sync with adjustable brightness, and a camera sits on top of the head. Walking is learned in simulation and brought back to the real robot, which can squat and stand, walk slowly, walk fast, and be directed by the Wandora wand.",
+      status: "In progress",
+      detail: "Legged Robotics · Sim-to-Real · 3D Printing"
     },
     {
       visual: "Embedded Networking",
+      accent: "teal",
       title: "Micro VLAN-Managed Network Switch",
       description: "A compact managed Ethernet switch with real-time port monitoring, VLAN configuration, traffic display, and a small color GUI.",
       status: "Project page placeholder",
       detail: "Embedded · Networking"
     },
     {
-      visual: "IoT Sensing",
-      title: "ESP32 Sensor Platform",
-      description: "Distributed temperature, humidity, and pressure sensing using ESP32, MQTT, InfluxDB, and Grafana for real-time multi-node visualization.",
-      status: "Project page placeholder",
-      detail: "IoT · MQTT · Grafana"
+      visual: "Handheld Interactive System",
+      accent: "violet",
+      image: "assets/img/wandora-interaction.gif",
+      imageAlt: "Rendered Wandora interface animation on its 160×80 color screen",
+      title: "Wandora",
+      description: "A multifunctional magic wand built on the ESP32-C6, with a 160×80 color screen, rotary encoder, finger buttons, IMU, and haptic feedback. It runs its own interactive system with themes, a card-based home screen, Wi-Fi/Bluetooth, OTA updates, a BLE air mouse, games, and signed installable apps, plus a native Windows firmware simulator. It also serves as the wand that commands the Ostrich Robot.",
+      detail: "ESP32-C6 · Embedded UI · PlatformIO",
+      links: [
+        { label: "Video", url: "https://youtu.be/V5AOy-oEViQ" },
+        { label: "GitHub", url: "https://github.com/ShuruiHu/Wandora" }
+      ]
     },
     {
       visual: "Mechatronics & Control",
+      accent: "slate",
+      image: "assets/img/voron-2.4.jpg",
+      imageAlt: "Voron 2.4 3D printer on the workbench",
       title: "Voron 2.4 Embedded Control Build",
       description: "Independent assembly, wiring, configuration, and debugging of a Voron 2.4 3D printer with integrated motion, sensing, thermal, and embedded control subsystems.",
-      status: "Project page placeholder",
+      status: "Completed",
       detail: "Embedded · Motion Control"
     }
   ],
